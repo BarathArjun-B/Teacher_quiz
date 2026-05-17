@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Grammar Basics: Nouns and Verbs",
+    "description": "A short interactive worksheet for class 5 grammar practice.",
+    "subject": "English Grammar",
+    "classLevel": "Class 5",
+    "timerMinutes": 10,
+    "questions": [
+      {
+        "question": "Which word is a noun in this sentence: The child reads quietly.",
+        "options": ["reads", "quietly", "child", "the"],
+        "correctAnswer": 2,
+        "explanation": "A noun names a person, place, thing, or idea."
+      },
+      {
+        "question": "Choose the verb: Maya writes a letter.",
+        "options": ["Maya", "writes", "letter", "a"],
+        "correctAnswer": 1,
+        "explanation": "A verb shows an action."
+      }
+    ]
+  }
+]
