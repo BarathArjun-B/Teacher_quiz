@@ -1,4 +1,4 @@
-# SmartQuiz AI
+# SmartQuiz AI for Teachers
 
 SmartQuiz AI is a full-stack EdTech SaaS project for converting worksheet sharing into a smooth mobile quiz experience. Teachers sign in with Google, upload PDFs/images, add Google Drive or external links, create MCQs, generate public quiz links, track submissions, and let students download PDF reports.
 
