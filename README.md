@@ -2,7 +2,7 @@
 
 SmartQuiz AI is a full-stack EdTech SaaS project for converting worksheet sharing into a smooth mobile quiz experience. Teachers sign in with Google, upload PDFs/images, add Google Drive or external links, create MCQs, generate public quiz links, track submissions, and let students download PDF reports.
 
-## Tech Stack
+## Tech Stack for smartquiz
 
 - Frontend: React, Vite, Tailwind CSS, Framer Motion, React Router, Axios, Lucide, React Hot Toast
 - Backend: Node.js, Express, MongoDB, Mongoose, JWT, Firebase Admin SDK, Multer, PDFKit, link validation
